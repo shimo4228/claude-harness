@@ -24,7 +24,7 @@ project agent が担ってよい。その場合も**訳出の方法論は本 ski
 - **対象外**:
   - AI 向け doc（`llms.txt` / `llms-full.txt` / FAQ）→ `llms-txt-writer`
   - 学術 citation / reference list の format 検証 → `citation-formatter`
-- **defer**: AI-slop原則は執筆の背骨（`~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md` の 2）、Title規約・出典編入は`writing-ecosystem`、言語別slop診断は同skillの
+- **defer**: AI-slop原則は執筆の背骨（`~/MyAI_Lab/writing/.claude/rules/writing-principles.md` の 2）、Title規約・出典編入は`writing-ecosystem`、言語別slop診断は同skillの
   `references/style-diagnostics.md`を正本とする。
 - **defer**: 出力先channelのvoice / register / 語尾の実値は、そのprojectのpublication channel contractを正本として引く。
 
@@ -158,8 +158,8 @@ back-translation は**意味の drift** を捕まえるが **voice / 自然さ�
 
 ## Related
 
-- `~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md` — 執筆の背骨（確度・語などの原則）
-- `writing-ecosystem` skill — Title / 出典編入の正本（本 skill が defer する先。`~/MyAI_Lab/zenn-content` 常駐）
-- `essay-reviewer` / `editor` agent — 翻訳後の EN review（`~/MyAI_Lab/zenn-content/.claude/agents/` 常駐）
+- `~/MyAI_Lab/writing/.claude/rules/writing-principles.md` — 執筆の背骨（確度・語などの原則）
+- `writing-ecosystem` skill — Title / 出典編入の正本（本 skill が defer する先。`~/MyAI_Lab/writing` 常駐）
+- `essay-reviewer` / `editor` agent — 翻訳後の EN review（`~/MyAI_Lab/writing/.claude/agents/` 常駐）
 - `citation-formatter` agent — 学術 citation の format 検証（本 skill の対象外。`~/MyAI_Lab/paper-lab` 常駐）
 - `llms-txt-writer` skill — AI 向け doc（本 skill の対象外）

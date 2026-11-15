@@ -134,6 +134,8 @@ triage 2026-11-08: 照合先の 2 経路のうち review-when-watch は 30 run �
 照合先:   `grep -rlE 'api\.typesafe\.ai|jev_client' skills/*/scripts hooks scripts` が 1 件以上（2026-11-08 は 0 件）、または DSPy の changelog
 成立時:   draft（その judge をパイロットに選び直す）
 
+triage 2026-11-15: grep は 0 件。DSPy は 3.5.0（2026-11-10）が出て、Jev は `dspy.LM("typesafe:jev-latest")` へ統合され GEPA が experimental を外れたが、Jev の API 文書（`api/experimental/DecisionTypes`、2026-10-19 更新）は「generative optimizers, and fine-tuning are unsupported with Jev」と明記している。Jev 判定器に使えるのは引き続き ReAnchor の数値較正だけ。未成立。
+
 ## Next action
 
 上の再開条件を triage で照合する。成立したらパイロットを選び直す。

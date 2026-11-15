@@ -5,7 +5,7 @@ an LLM judge is bad at counting (how many ADR references, how many coined-term
 candidates, how many lines before the first section, which <details> blocks hide
 what) and hands them to `readme-judge` as JSON. It never decides whether a README
 is good: no severity, no threshold, no failing exit code. The same design as
-zenn-content's `scripts/zenn_evidence.py` — the judge reads the JSON as one input
+the writing repo's `scripts/zenn_evidence.py` — the judge reads the JSON as one input
 among several and owns the named verdict.
 
 Exit codes: 0 = evidence emitted (always, regardless of content), 2 = file not

@@ -8,14 +8,14 @@ disable-model-invocation: true
 
 # wiki-harvest — LLM wiki から研究 repo への還元
 
-研究 repo セッションで実行し、LLM wiki（Obsidian Vault）の合成知識から **その repo の次アクションを変えうる候補だけ**を抽出して、一次出典付きのランク付き候補台帳（ledger）を repo 内に生成する。
+研究 repo セッションで実行し、LLM wiki（research-notes repo）の合成知識から **その repo の次アクションを変えうる候補だけ**を抽出して、一次出典付きのランク付き候補台帳（ledger）を repo 内に生成する。
 
 > 兄弟スキル: `wiki-query` = chat 上の自由 Q&A（良回答は `wiki/concept/` へ書き戻す）。`wiki-harvest` = repo 向け定型抽出 → 台帳。
 
 ## Vault パス（固定）
 
 ```
-VAULT="$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/Obsidian Vault"
+VAULT="$HOME/MyAI_Lab/research-notes"
 ```
 
 - 概念ページ: `$VAULT/wiki/concept/<概念名>.md`
@@ -31,7 +31,6 @@ VAULT="$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/Obsidian Vaul
 - **書き込みは repo 内の ledger（+ 初回の `.gitignore` 1 行）のみ**。`.notes/wiki-harvest/ledger.md`（working/non-citable・gitignore 対象）だけを生成・更新する。
 - **durable/citable な成果物（`docs/decision-history/` / `graph.jsonld` / `glossary.md` / `manifesto.md`）には書かない**。それらへの昇格は人間承認の別ステップで、昇格するかは repo author が判断する（durable 成果物は戻しにくい — reversibility gate）。
 - **prototype 系候補（`response-type: prototype`）のコード・計器も自動で実装しない**。この skill は候補の抽出と triage までで、計器/spike の実行は人間承認の別ステップ。harvest がやるのは「何を測るべきか」を ledger に書くところまで。
-- iCloud dataless プレースホルダに注意: 読んだ concept ページ本文が空なら未ダウンロードの可能性。その旨を報告する。
 
 ## 手順
 
@@ -121,7 +120,7 @@ working tier = この ledger（`.notes/wiki-harvest/ledger.md`。gitignore・non
 citation を durable artifact に deposit する）**の前に、元の一次文献に対して主張を fact-check する**。抽出段（Step 4）は
 一次 ID を*見つける*だけ。この Step 6 はその一次が digest の言う通りの内容かを*確認*する — 別工程。
 
-- **機構・手法の主張**（「論文 X はこういう仕組み」）→ **`fact-checker` agent**（`~/MyAI_Lab/zenn-content` 常駐）に一次（arXiv/DOI）照合を依頼。
+- **機構・手法の主張**（「論文 X はこういう仕組み」）→ **`fact-checker` agent**（`~/MyAI_Lab/writing` 常駐）に一次（arXiv/DOI）照合を依頼。
 - **数値・実証・access-blocked な一次** → **`cited-source-mirror-verification` skill**（③ citation は従来どおりこれ。`~/MyAI_Lab/paper-lab` 常駐）。
 - **一次が到達不能**なら claim は `UNVERIFIABLE` のまま。採用するなら durable artifact に「**未照合の前提**」と明記するか、`defer`。
 

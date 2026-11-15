@@ -68,7 +68,7 @@ config が読めない環境では auto-memory の vault パスを使う。
   (見本の場所・特徴・却下された register) がそこにある。無い環境では、ユーザーの
   過去ポストやブログを 1〜2 本読んで register を写し取るか、ユーザーに 1 回聞く。
   記事の文体と SNS の文体は別物として扱う
-- AI slop と文の原則 → 執筆の背骨 `~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md` と診断表 `~/MyAI_Lab/zenn-content/.claude/skills/writing-ecosystem/references/style-diagnostics.md`。**Voice は defer しない**（意図的分岐。
+- AI slop と文の原則 → 執筆の背骨 `~/MyAI_Lab/writing/.claude/rules/writing-principles.md` と診断表 `~/MyAI_Lab/writing/.claude/skills/writing-ecosystem/references/style-diagnostics.md`。**Voice は defer しない**（意図的分岐。
   正本側の Related に登録済み）
 - 脱 AI-tell → skill: `public-comment` の改稿規律を公開ポストにも適用する
 

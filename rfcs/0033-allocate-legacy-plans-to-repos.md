@@ -70,6 +70,8 @@ triage 2026-10-25（続き）: 著者の OK で `quizzical-herding-squid.md` を
 
 triage 2026-11-08: 名指しの 3 本（`log-readers-census`・`herdr-zed-review-surface`・`embodiment-ai-feedback-loop`）は zenn-content の `articles/` にファイルが無い。2026-10-25 以降の公開は `harness-stocktake-after-doctor`（8e0dc1d、2026-11-02）だけで、`planning/plans` の 11 本に対応する plan は無い（grep）。未成立。
 
+triage 2026-11-15: 名指しの 3 本（`log-readers-census`・`herdr-zed-review-surface`・`embodiment-ai-feedback-loop`）は zenn-content の `articles/` にまだファイルが無い。2026-11-07 以降に `articles/` へ足された記事は 0 本（`git log --diff-filter=A`）で、`planning/plans` は 11 本のまま。未成立。
+
 ## Next action
 
 上の再開条件のどちらかが成立したら、成立した側だけを片付ける。両方終わったら done。

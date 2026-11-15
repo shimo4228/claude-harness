@@ -32,7 +32,8 @@ origin: shimo4228
 | YouTube | タイトル + サムネイル（文字と絵） | 何が見られるかを正しく伝え、間違ったクリックを防ぐ |
 | GitHub | repo 名 + description + social preview | 「これは何か」。検索は名前・description・topics・README を見る |
 | Zenodo / 論文 | タイトル + keywords | 検索と引用に耐える記述性。主要語と実質的な結果を入れる |
-| README tagline・SNS 告知の 1 行目 | 1 行 | 「何のための何か」／記事の一番具体的な事実 |
+| README tagline | 1 行 | 「何のための何か」 |
+| SNS 告知の 1 行目 | 1 行 | リンクのカードが題と画像を出すので、カードに無いことを言う（書いた事情・いちばん引っかかった一点・残った問い）。決まりの正本は skill: `social-post` の「カードとの分担」 |
 
 platform の文字数・記法は project 側の定義（あれば）に従い、無ければ公式の上限を確かめて使う。
 project に著者の題の規約（Title Conventions 等）があれば読み、手順 3 の制約の 1 つとして渡す。

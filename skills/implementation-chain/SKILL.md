@@ -159,7 +159,7 @@ TDD は発火する場合 Plan の後に置く。Verify は全レビュー後（
 
 | doc 分類 | orchestrator skill |
 |---|---|
-| 記事 / エッセイ / newsletter（人間向け prose） | `writing-ecosystem`（正本は `~/MyAI_Lab/zenn-content` — 記事作業はその repo を working dir に含めて行う） |
+| 記事 / エッセイ / newsletter（人間向け prose） | `writing-ecosystem`（正本は `~/MyAI_Lab/writing` — 記事作業はその repo を working dir に含めて行う） |
 | 学術論文 / preprint / position paper | `paper-ecosystem`（正本は `~/MyAI_Lab/paper-lab` — 論文作業はその repo を working dir に含めて行う） |
 | README / repo トップページ | `readme-writer` |
 | llms.txt 等 AI-doc | `llms-txt-writer` |

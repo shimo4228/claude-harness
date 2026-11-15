@@ -34,7 +34,7 @@ origin: shimo4228
 
 ## 文体規約
 
-語彙・構造の tell リストの正本は `~/MyAI_Lab/zenn-content/.claude/skills/writing-ecosystem/references/style-diagnostics.md`、原則は執筆の背骨 `~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md` の 2 — ここに複製しない。コメント genre 固有の追加分のみ:
+語彙・構造の tell リストの正本は `~/MyAI_Lab/writing/.claude/skills/writing-ecosystem/references/style-diagnostics.md`、原則は執筆の背骨 `~/MyAI_Lab/writing/.claude/rules/writing-principles.md` の 2 — ここに複製しない。コメント genre 固有の追加分のみ:
 
 - **スレッドの register に合わせる**: 既存コメントの長さ・フォーマット水準を上限とする。自分の過去コメントがあるスレッドでは、その声との連続性も保つ（急な文体変化自体が不自然さの signal）
 - **concede-first / net-giver の 3 拍**: ①相手の nuance ある論点を具体的に認める → ②根拠ある価値を 1 つ足す（実例・反直感の史実・視覚的類推）→ ③鋭い一文で終える。リンク勧誘・「続きは私の記事で」をしない
@@ -74,6 +74,6 @@ origin: shimo4228
 
 ## Related
 
-- 語彙・構造 tell の正本: `~/MyAI_Lab/zenn-content/.claude/skills/writing-ecosystem/references/style-diagnostics.md`（原則は背骨 `~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md`）
+- 語彙・構造 tell の正本: `~/MyAI_Lab/writing/.claude/skills/writing-ecosystem/references/style-diagnostics.md`（原則は背骨 `~/MyAI_Lab/writing/.claude/rules/writing-principles.md`）
 - 記事・エッセイ: `writing-ecosystem` / AI 向け doc: `llms-txt-writer`
 - EN 起草時の翻訳品質: `prose-translation`（長文の場合のみ。コメントは本 skill の日本語訳併記で足りる）

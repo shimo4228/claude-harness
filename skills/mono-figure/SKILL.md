@@ -49,8 +49,10 @@ manifest は図のファイルの先頭にコメントで残す（HTML なら HT
 
 mono-color の Default Deliverable（ラスター画像を `~/Desktop/Claude skills/mono-color/` に保存）、
 Output Format、manifest を見せない規則の代わりに、図はその repo の置き場に、その repo の寸法・path・
-上限で出す。zenn-content は `zenn-format` の Figures（HTML に描いて PNG に撮る）、README は
+上限で出す。writing repo は `zenn-format` の Figures（HTML に描いて PNG に撮る）、README は
 readme-writer の `references/overview-diagram.md`（言語ごとの SVG をそのまま commit）。
+writing repo の note / Substack のエッセイに入れる、順に組み上がる図（GIF）は、色も寸法も別の決まりで、
+`writing-ecosystem` の `references/essay-figures.md` が持つ。
 
 ## 既定の道: SVG で描く
 
@@ -64,7 +66,7 @@ readme-writer の `references/overview-diagram.md`（言語ごとの SVG をそ�
    描き直す。ファイルの大きさを置き場の上限内に収め、server を止める
 5. mono-color の Final Quality Gate のうち、上で外していない項目で見直す
 
-図の文字と原稿の照合は、その repo の執筆手順が持つ（zenn-content では writing-ecosystem の
+図の文字と原稿の照合は、その repo の執筆手順が持つ（writing repo では writing-ecosystem の
 fact-checker）。
 
 ## 画像生成の道: Herdr で Codex に生成させる
@@ -76,7 +78,7 @@ skill: `herdr`、委譲の境界は `rules/common/boundary.md`。
 1. `codex features list` で `image_generation` が有効かを確かめる
 2. mono-color の Prompt Compiler で 5 段落の prompt を組む。図の文字は 1 つ残らず prompt に
    書き、「書いた文字だけを、原稿の言語のまま描く」と指定する。manifest と prompt を 1 ファイルに
-   書き出す（置き場は repo の規約。zenn-content は zenn-format の Figures）
+   書き出す（置き場は repo の規約。writing repo は zenn-format の Figures）
 3. `herdr pane split --current --direction right --cwd "$PWD" --no-focus` で隣に pane を作り、
    `herdr agent start <name> --kind codex --pane <pane-id>` で Codex を立てる
 4. skill: `agent-send` で送る: `agent-send.sh prompt <pane-id> --text "<file> を読み、## Prompt の文で画像生成を 1 回行い、<出力 path> に保存し、path だけを返す"`
@@ -89,5 +91,6 @@ skill: `herdr`、委譲の境界は `rules/common/boundary.md`。
 
 ## 参照
 
-- 図を置くか・何枚・どこに置くか・寸法: その repo の規約（zenn-content は `zenn-format` の Figures）
-- 英語版の図: zenn-content は `devto-translator` の Phase 1.5
+- 図を置くか・何枚・どこに置くか・寸法: その repo の規約（writing repo は `zenn-format` の Figures。エッセイの動く図は
+  `writing-ecosystem` の `references/essay-figures.md`）
+- 英語版の図: writing repo は `devto-translator` の Phase 1.5

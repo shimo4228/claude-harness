@@ -36,8 +36,8 @@ _DEGREE_ADVERB_JA_RE = re.compile(
     r"とても|非常に|かなり|しっかり|すごく|本当に|極めて|めちゃくちゃ"
 )
 # Small slop vocabulary. The canonical banned list lives in writing-ecosystem
-# (resident in ~/MyAI_Lab/zenn-content/.claude/skills/);
-# this copy is deliberately short (same choice zenn-content made) and only
+# (resident in ~/MyAI_Lab/writing/.claude/skills/);
+# this copy is deliberately short (same choice the writing repo made) and only
 # produces evidence lines — the judge decides whether a hit matters.
 _SLOP_EN = (
     "powerful tool",

@@ -173,7 +173,7 @@ Mermaid styling・辺の交差の直し方・hero の仕様と生成の作法・
 README は最初の着地面で、読者の大半は著者の文脈を何も知らない。
 
 - **AI-slop の診断表（正本は `writing-ecosystem` の references/style-diagnostics.md —
-  `~/MyAI_Lab/zenn-content` 常駐）を README の prose にも当てる。** 特に EN の em-dash 多用 —
+  `~/MyAI_Lab/writing` 常駐）を README の prose にも当てる。** 特に EN の em-dash 多用 —
   修正は文の再構築で行い、`:` / `;` への機械置換をしない
 - **日本語 README の地の文はですます調**（記事の channel contract の register からの意図的な分岐）。表の
   セル・体言止め・見出し・alt は適用外。日本語の段落は 1 行で書く（文の途中の改行は GitHub で空白に
@@ -289,7 +289,7 @@ uv run python -m scripts.readme_render fixtures/sample_clean.md --out <scratch>/
 - plugin `codex@openai-codex`（read-only の `/codex:rescue`）— 著者が求めたときの cross-model レビュー
 - [`llms-txt-writer`](../llms-txt-writer/SKILL.md) / [`jsonld-knowledge-graph`](../jsonld-knowledge-graph/SKILL.md) — 機械 surface
 - skill: `archify` — 詳しい構成図（HTML）。README には概要図を置き、構成図は docs/ からリンクする
-- `~/MyAI_Lab/zenn-content/.claude/skills/writing-ecosystem/references/style-diagnostics.md` — AI slop の診断表の正本。執筆の原則は背骨 `~/MyAI_Lab/zenn-content/.claude/rules/writing-principles.md`
+- `~/MyAI_Lab/writing/.claude/skills/writing-ecosystem/references/style-diagnostics.md` — AI slop の診断表の正本。執筆の原則は背骨 `~/MyAI_Lab/writing/.claude/rules/writing-principles.md`
 - `references/` — `readme-judge-checklist.md` / `visual.md` / `overview-diagram.md` / `ja-register.md` / `about.md` / `tagline-eval.md`
 - `evals/read-through-log.md` — 通読指摘数の記録
 - `inspiration.md` — 設計の出自・外部エビデンスの出典

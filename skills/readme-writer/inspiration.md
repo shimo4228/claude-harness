@@ -42,7 +42,7 @@ what markdownlint and each repo's link scan already enforce, and its five
 warnings never touched the actual failure mode of a mature README — context
 density (ADR references, sibling repos, coined terms, internal history piling up
 commit after commit). It was replaced by `scripts/readme_evidence.py`, modeled on
-zenn-content's `scripts/zenn_evidence.py`: a script that **counts and lists** but
+the writing repo's `scripts/zenn_evidence.py`: a script that **counts and lists** but
 never decides (no severity, no threshold, exit 0 regardless of content). The
 verdict moved to a fresh-context judge agent (`readme-judge`) inside a revision loop capped at two rounds, with
 a binding final judgment on the frozen candidate and the author's read-through as

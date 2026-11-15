@@ -288,4 +288,4 @@ schema に version / count / churning field を持たせていない限り、こ
 
 - `llms-txt-writer` — llms.txt / llms-full.txt 本体の書き方、navigator 設計、GEO/AEO 最適化
 - `context-sync` — graph.jsonld と prose docs の drift audit、project doc role の overlap 整理（Maintain phase）
-- `writing-ecosystem`（`~/MyAI_Lab/zenn-content` 常駐）— 記事・blog post の文体設計
+- `writing-ecosystem`（`~/MyAI_Lab/writing` 常駐）— 記事・blog post の文体設計

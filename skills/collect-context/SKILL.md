@@ -80,7 +80,7 @@ Selected Theme Packet がある場合は、そこに列挙された session sour
 Claude / Codex JSONL の本文抽出は、執筆 repo の `session-theme-mining` helper の有無で分ける:
 
 - **helper が入っている** — それで抽出する（形式差分と redaction の正本）。`MINING` は執筆 repo の
-  skill ディレクトリ（zenn-content なら `~/MyAI_Lab/zenn-content/.claude/skills/session-theme-mining`）:
+  skill ディレクトリ（writing repo なら `~/MyAI_Lab/writing/.claude/skills/session-theme-mining`）:
 
   ```bash
   MINING=<執筆 repo>/.claude/skills/session-theme-mining
@@ -275,4 +275,4 @@ grep -rli "<スコープのキーワード>" .notes/ 2>/dev/null | head -10
 - スコープが広すぎる場合は AskUserQuestion で**収集範囲**を絞る（記事の方向性を聞くのではない）
 - 受け側 repo での執筆開始時は、この台帳 + セッションログ索引が入力のすべて。
   台帳に無い記憶に頼らせない設計にする
-- テーマ未選択なら、先に執筆 repo のテーマ選定 skill（zenn-content では `session-theme-mining`）で候補を発見・比較する
+- テーマ未選択なら、先に執筆 repo のテーマ選定 skill（writing repo では `session-theme-mining`）で候補を発見・比較する

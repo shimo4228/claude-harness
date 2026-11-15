@@ -1,7 +1,7 @@
 """Hermetic tests for adr_lint.py — fixture corpora built in tmp_path.
 
 Covers the deviation patterns measured in real corpora on 2026-08-26:
-case-mismatched headings (CA), missing Date (zenn-content), Status prose
+case-mismatched headings (CA), missing Date (writing), Status prose
 suffixes (harness + CA), non-standard filenames (g-kentei-ios), References
 template (CA), and the harness exemption boundaries (0009 / 0044).
 """

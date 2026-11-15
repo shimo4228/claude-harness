@@ -142,6 +142,6 @@ Dominant No: <one line, or なし>
 
 ## When NOT to Use This Agent
 
-- Articles and essays → `writing-ecosystem`（`~/MyAI_Lab/zenn-content`）
+- Articles and essays → `writing-ecosystem`（`~/MyAI_Lab/writing`）
 - llms.txt and other AI-only docs → `llms-txt-writer`
 - Writing or rewriting the README → the readme-writer orchestrator writes; this agent only judges

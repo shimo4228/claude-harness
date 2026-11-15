@@ -1,36 +1,37 @@
 ---
 name: wiki-query
-description: "Ask the Obsidian LLM wiki (wiki/concept/) a question and get a synthesized answer with [[ ]] sources; good cross-page answers go back into the wiki. Use when asking the wiki (wiki に聞いて), or when past daily-research notes would answer faster than grep."
+description: "Ask the LLM wiki in the research-notes repo (wiki/concept/) a question and get a synthesized answer with [[ ]] sources; good cross-page answers go back into the wiki. Use when asking the wiki (wiki に聞いて), or when past daily-research notes would answer faster than grep."
 user-invocable: true
 origin: shimo4228
 ---
 
 # wiki-query — LLM wiki への出典付き問い合わせ
 
-Obsidian Vault 内の LLM wiki に問い合わせ、**出典 `[[ ]]` を明記した合成回答**を返す。
+research-notes repo（daily-research のノートの置き場）の LLM wiki に問い合わせ、**出典 `[[ ]]` を明記した合成回答**を返す。
 複数ページを横断して合成した良回答は wiki に書き戻す（filing）。
 
 > パターンの出自: wiki の運用モデル（LLM がメンテする markdown wiki、人間は curation と問いに集中）と query 書き戻し（"good answers can be filed back into the wiki as new pages"）は Andrej Karpathy の「LLM Wiki」構想に由来する。この skill ファイル自体は shimo4228 の実装。
 
-このファイルが **query 手順の正本**。vault の `CLAUDE.md` §8-query はここに defer する。
+このファイルが **query 手順の正本**。notes repo の `CLAUDE.md` §8-query はここに defer する。
 
 ## Vault パス（固定）
 
 ```
-VAULT="$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/Obsidian Vault"
+VAULT="$HOME/MyAI_Lab/research-notes"
 ```
+
+daily-research の `config.toml` の `vault_path` が同じ場所を指す。git の作業ツリーで、書いた変更は翌朝の
+daily-research の run が commit して private repo へ push する。
 
 - 概念ページ: `$VAULT/wiki/concept/<概念名>.md`
 - インデックス: `$VAULT/wiki/index.md`
 - 構造グラフ: `$VAULT/wiki/graph.jsonld`（symlink → `~/MyAI_Lab/daily-research/graph.jsonld`）
-- 原資料: `$VAULT/daily-research/`, `$VAULT/archive/`
+- 原資料: `$VAULT/daily-research/`
 
 ## 制約
 
-- **source 層は不変**: `daily-research/` `archive/` `99_Attachment/` には書き込まない。
+- **source 層は不変**: `daily-research/` には書き込まない。
 - 書き込み対象は **`wiki/concept/` + `wiki/log.md` + index 再生成**のみ。source の新規取り込み（ingest）と wiki 全体の lint は vault セッション専用のまま。
-- **Obsidian 起動中に vault の .md を書かない**（iCloud 同期競合）。書き戻し手順 1 のチェックを必ず通す。
-- iCloud dataless プレースホルダに注意: 読んだファイルの本文が空なら未ダウンロードの可能性。その旨を報告する。
 
 ## 手順（query）
 
@@ -55,16 +56,15 @@ filing するのは、**複数の concept ページ / ソースを横断して�
 
 ### Filing 手順
 
-1. **Obsidian チェック**: `pgrep -x Obsidian`。起動中なら graceful 終了（`osascript -e 'quit app "Obsidian"'` → 数秒待って再確認）。終了できなければ **filing を skip し、その旨と filing 候補の内容を報告**する（回答自体は返してよい）。
-2. **名寄せ**: `wiki/index.md` と `$VAULT/scripts/tag_consolidate.py` の `TAG_MERGE_MAP` を確認し、新規ページか既存ページ統合かを決める。表記揺れ・英語名は新タグを作らず正規形 + `aliases` で吸収。
-3. **新規ページ**は下記骨格で `wiki/concept/<正規概念名>.md` に作成。ファイル名 = `# 見出し` = 正規タグを一致させる。**関連概念に最低 2 リンク**を張り、相手ページの「関連概念」節にも逆リンクを追記する（孤立ページを作らない）。
-4. **出典規律**: wiki 由来の claim は `[[ ]]` リンク。研究 repo 由来の claim は repo 名 + ファイルパスを素のテキストで併記する（repo へは wikilink を張れないが provenance は残す）。
-5. **log 追記**: `wiki/log.md` に `## [YYYY-MM-DD] query-filing | <問い> → [[<concept>]]` を 1 行追記。
-6. **index 再生成 + 検証**: `cd "$VAULT" && /opt/homebrew/bin/python3 scripts/wiki_index.py --apply && /opt/homebrew/bin/python3 scripts/wiki_lint.py`。lint がエラーを出したら自分の filing 分を修正する。
+1. **名寄せ**: `wiki/index.md` と `$VAULT/scripts/tag_consolidate.py` の `TAG_MERGE_MAP` を確認し、新規ページか既存ページ統合かを決める。表記揺れ・英語名は新タグを作らず正規形 + `aliases` で吸収。
+2. **新規ページ**は下記骨格で `wiki/concept/<正規概念名>.md` に作成。ファイル名 = `# 見出し` = 正規タグを一致させる。**関連概念に最低 2 リンク**を張り、相手ページの「関連概念」節にも逆リンクを追記する（孤立ページを作らない）。
+3. **出典規律**: wiki 由来の claim は `[[ ]]` リンク。研究 repo 由来の claim は repo 名 + ファイルパスを素のテキストで併記する（repo へは wikilink を張れないが provenance は残す）。
+4. **log 追記**: `wiki/log.md` に `## [YYYY-MM-DD] query-filing | <問い> → [[<concept>]]` を 1 行追記。
+5. **index 再生成 + 検証**: `cd "$VAULT" && /opt/homebrew/bin/python3 scripts/wiki_index.py --apply && /opt/homebrew/bin/python3 scripts/wiki_lint.py`。lint がエラーを出したら自分の filing 分を修正する。
 
 ### 骨格
 
-**正本は vault `CLAUDE.md` §5。複製を置かない** — 研究 repo セッションからは vault の
+**正本は notes repo の `CLAUDE.md` §5。複製を置かない** — 研究 repo セッションからは notes repo の
 canon が自動ロードされないので写したくなるが、写した版は必ず drift する（2026-08-23 の
 stocktake 時点で、この節の旧複製は `## 矛盾・論争` を落としており、それは `wiki-harvest`
 Step 2 category ② が収穫する節だった。この skill 経由で filing したページが収穫面を
