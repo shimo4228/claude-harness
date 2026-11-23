@@ -2,8 +2,9 @@
 # 概要図（README 冒頭の図）
 
 README の第一画面に置く 1 枚の図。役割は**人間の注意**（開いて数秒で「何が起きる仕組みか」を
-掴ませる）で、情報は本文が持つ。見た目と描き方は skill: `mono-figure`（mono-color の紙・インク・
-書体 + artifact-diagramming）が決め、ここには README という置き場の約束だけを置く。本文の図
+掴ませる）で、情報は本文が持つ。色は Design System「Halftone Blue」（https://claude.ai/artifact/MaAtHoWenMm2pFyw7kKfir。描く前に Artifact の道具で
+`project/README.md` と `project/tokens.json` を読む。読めないときの写し: 紙 `#FBF8EF`、墨 `#1A1A1A`、強調 `#058CB8`）、
+描き方は Claude 同梱の skill: `artifact-diagramming` が決め、ここには README という置き場の約束だけを置く。本文の図
 （Mermaid・構成図）の規約は `visual.md`、この図はその「図にすべきか絞る」の例外として既定で置く。
 
 ## いつ置くか
@@ -47,9 +48,9 @@ README の第一画面に置く 1 枚の図。役割は**人間の注意**（開
   </p>
   ```
 
-- SVG の約束（mono-figure の SVG をこの置き場に合わせる）:
+- SVG の約束（この置き場に合わせる）:
   - `viewBox` 幅 960。GitHub のスマホ表示で約 0.4 倍に縮むので、見出し 25px 以上・補足 17px 以上
-  - mono-color の紙の色の rect を最背面に置く（GitHub の light / dark どちらでも読める）
+  - Halftone Blue の紙の色（`paper`）の rect を最背面に置く（GitHub の light / dark どちらでも読める）
   - `role="img"`、言語別の `<title>` / `<desc>`
   - font-family は閲覧側の環境で落ちない stack で書く（書体を描き込まない SVG は閲覧者の font で
     描かれる）。例: sans `-apple-system, BlinkMacSystemFont, "Segoe UI", …`、和文版は

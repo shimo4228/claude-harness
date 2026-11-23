@@ -80,7 +80,6 @@ Each skill defines a workflow that Claude can invoke via slash command (`/<skill
 - [rfc-writer](skills/rfc-writer/SKILL.md): files one entry in the public `rfcs/` ledger — filing bar, numbering, template, publication rules, index line
 - [jev-judgment-design](skills/jev-judgment-design/SKILL.md): moving closed LLM judgments (relevance, novelty, evidence strength) to TypeSafe Jev — code decides from Jev's probabilities, canaries catch over-filtering
 - [author-calibrated-eval](skills/author-calibrated-eval/SKILL.md): tuning LLM-written prose against the author's own reading — frozen inputs, a hard-case set, blind side-by-side reads, an LLM judge that only gates faithfulness
-- [mono-figure](skills/mono-figure/SKILL.md): draws static explanatory figures for articles and READMEs in the mono-color look, as SVG by default
 
 ## Agents
 

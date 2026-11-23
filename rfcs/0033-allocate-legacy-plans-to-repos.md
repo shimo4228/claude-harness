@@ -72,6 +72,14 @@ triage 2026-11-08: 名指しの 3 本（`log-readers-census`・`herdr-zed-review
 
 triage 2026-11-15: 名指しの 3 本（`log-readers-census`・`herdr-zed-review-surface`・`embodiment-ai-feedback-loop`）は zenn-content の `articles/` にまだファイルが無い。2026-11-07 以降に `articles/` へ足された記事は 0 本（`git log --diff-filter=A`）で、`planning/plans` は 11 本のまま。未成立。
 
+triage 2026-11-22: 原稿の repo は 2026-11-15 に zenn-content から writing へ改名された（`~/MyAI_Lab/writing`、83bf489）。照合先はそこで見た。名指しの 3 本（`log-readers-census`・`herdr-zed-review-surface`・`embodiment-ai-feedback-loop`）は `articles/` にまだファイルが無く、2026-11-14 以降に `articles/` へ足された記事は 0 本（`git log --diff-filter=A`）、`planning/plans` は 11 本のまま。未成立。照合先の path を writing に書き直す案を digest の記帳に出した。
+
+**2026-11-23 照合先の書き直し** — triage digest 2026-11-22（t-03）の承認。原稿の repo が 2026-11-15 に zenn-content から writing へ改名されたので（83bf489）、照合先の path と repo 名だけを直す。条件の中身は変えない。
+
+再開条件: writing の該当記事が公開される（`cozy-pondering-hartmanis` → `log-readers-census`、`piped-conjuring-sunset` → `herdr-zed-review-surface`、`claude-code-claude-crystalline-pizza` → `embodiment-ai-feedback-loop` ほか）
+照合先:   `~/MyAI_Lab/writing` の `articles/<slug>.md` の `published: true`（plan は同 repo の `planning/plans`）
+成立時:   accepted（該当 plan を `docs/plans/` へ移す）
+
 ## Next action
 
 上の再開条件のどちらかが成立したら、成立した側だけを片付ける。両方終わったら done。

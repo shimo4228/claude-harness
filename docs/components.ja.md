@@ -47,7 +47,6 @@
 | [review-to-lint](../skills/review-to-lint/SKILL.md) | reviewer のチェックリストのうち機械で判定できる項目を決定論 script に移し、reviewer（agent / review skill）には判断の要るチェックだけを残す |
 | [jev-judgment-design](../skills/jev-judgment-design/SKILL.md) | LLM の閉じた判定（関係あるか・新しいか・証拠の強さ）を TypeSafe Jev に移す設計。比べる相手を state に入れ、採否は Jev の確率からコードが決め、canary で落としすぎを見る |
 | [author-calibrated-eval](../skills/author-calibrated-eval/SKILL.md) | LLM が書く読み物を著者の読みを正解にして磨くループ。材料の固定、難所セット、強いモデルの参照稿を混ぜた blind 読み比べ、LLM 判定役は忠実さの足切り専任 |
-| [mono-figure](../skills/mono-figure/SKILL.md) | 記事や README の静的な説明図（線・矢印・数字・ラベル）を mono-color の見た目（紙・インク・書体・余白）で作る。既定は Claude が SVG で描き、必要な platform では PNG に撮る |
 | [agent-send](../skills/agent-send/SKILL.md) | Send a prompt to an agent running in a Herdr pane and confirm it landed, or wait until its work is done |
 | [persona-read-loop](../skills/persona-read-loop/SKILL.md) | 隔離した 3 人の LLM の読み手に稿（記事・README）を周回で読ませ、見せ方だけを直し、改稿ごとに足した主張を数える。ユーザーリサーチの代わりではない |
 | [social-post](../skills/social-post/SKILL.md) | 新しい記事の告知や断片を X・Bluesky・Substack Notes の投稿にし、Buffer の下書きに入れる（予約と公開は著者） |

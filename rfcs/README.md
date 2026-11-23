@@ -48,3 +48,4 @@ README には書かない（複製は drift する）。
 | [0034](0034-llm-as-judge-definition-search.md) | llm-as-judge の判定定義を仮説として扱う — 問いと verdict 境界の候補を、固定した下流評価で比べる外側ループ |
 | [0035](0035-triage-packets-as-plans.md) | task-triage の kickoff packet を docs/plans/ に plan として commit してから dispatch する |
 | [0036](0036-claude-harness-verify-gate.md) | 公開 repo claude-harness に .claude/verify.sh を置き、bats scripts/tests と bats tests/ を回す |
+| [0037](0037-packet-must-not-attribution-lines.md) | task-triage の packet 雛形の Must-not に、commit と PR 本文の attribution 行の禁止を足す |

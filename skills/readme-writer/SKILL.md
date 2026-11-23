@@ -121,7 +121,7 @@ DOI repo の homepage・CITATION ファイル・release metadata は `release-do
 するのではない。
 
 - **概要図は、仕組みを知らないと使い始められない repo にだけ置く**: そういう repo は冒頭の段落の
-  直後に、skill: `mono-figure` で描いた図（少ない言葉、2〜4 枠）を言語ごとの SVG で置く。役割は人間の注意で、
+  直後に、図（少ない言葉、2〜4 枠。色は Design System「Halftone Blue」、描き方は skill: `artifact-diagramming`）を言語ごとの SVG で置く。役割は人間の注意で、
   情報は直後の段落が同じ内容を文で持つ。型（線形 / ループ）・ラベルと本文の語の揃え方・
   SVG の約束・描画確認は `references/overview-diagram.md`
 - **本文の図は、図にすべきかをまず絞る**: 3 ステップの線形・単純な列挙は prose / list / 小さな表。
