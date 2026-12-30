@@ -240,6 +240,11 @@ find "$STAGING" \( -name __pycache__ -o -name .pytest_cache -o -name .venv \
 # that produced them. Pruning the directory is the fix; the path guard below is
 # the backstop for the next artifact nobody thought about.
 
+# x-draft's voice profile stays in the source harness (author decision, 2026-12-30); SKILL.md
+# covers its absence. Matched by full path so a voice.md in any other skill still ships.
+rm -f "$STAGING/skills/x-draft/references/voice.md"
+rmdir "$STAGING/skills/x-draft/references" 2>/dev/null || true   # only when left empty
+
 # --- frontmatter YAML validation (GitHub / SkillsMP parse strictly; abort on invalid) ---
 if command -v python3 >/dev/null 2>&1 && python3 -c 'import yaml' >/dev/null 2>&1; then
   python3 - "$STAGING" <<'PYEOF' || exit 1
