@@ -49,7 +49,6 @@ The skills, agents and rules published in [claude-harness](../README.md), with w
 | [author-calibrated-eval](../skills/author-calibrated-eval/SKILL.md) | Tuning LLM-written prose against the author's own reading: frozen inputs, a hard-case set, blind side-by-side reads with a strong-model reference, and an LLM judge that only gates faithfulness |
 | [agent-send](../skills/agent-send/SKILL.md) | Send a prompt to an agent running in a Herdr pane and confirm it landed, or wait until its work is done |
 | [persona-read-loop](../skills/persona-read-loop/SKILL.md) | Three isolated LLM readers read a draft (article, README) in rounds; revise only how it is shown, and count what each revision added. A cheap check, not user research |
-| [social-post](../skills/social-post/SKILL.md) | Write X, Bluesky and Substack Notes posts for a new article or a fragment, and save them as Buffer drafts (the author schedules and publishes) |
 | [widen-the-ask](../skills/widen-the-ask/SKILL.md) | Before planning, widen a request with the human one question at a time, in three directions: altitude, range, depth |
 | [detail-loop](../skills/detail-loop/SKILL.md) | Refines a product whose skeleton is done, one detail unit at a time, freezing each fix as a check, until a review round finds nothing new |
 | [harness-stocktake](../skills/harness-stocktake/SKILL.md) | Take stock of the whole harness in one report and one approval, then apply on a branch (ハーネスの棚卸し) |

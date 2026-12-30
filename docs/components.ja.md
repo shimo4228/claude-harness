@@ -49,7 +49,6 @@
 | [author-calibrated-eval](../skills/author-calibrated-eval/SKILL.md) | LLM が書く読み物を著者の読みを正解にして磨くループ。材料の固定、難所セット、強いモデルの参照稿を混ぜた blind 読み比べ、LLM 判定役は忠実さの足切り専任 |
 | [agent-send](../skills/agent-send/SKILL.md) | Send a prompt to an agent running in a Herdr pane and confirm it landed, or wait until its work is done |
 | [persona-read-loop](../skills/persona-read-loop/SKILL.md) | 隔離した 3 人の LLM の読み手に稿（記事・README）を周回で読ませ、見せ方だけを直し、改稿ごとに足した主張を数える。ユーザーリサーチの代わりではない |
-| [social-post](../skills/social-post/SKILL.md) | 新しい記事の告知や断片を X・Bluesky・Substack Notes の投稿にし、Buffer の下書きに入れる（予約と公開は著者） |
 | [widen-the-ask](../skills/widen-the-ask/SKILL.md) | プランに入る前に、依頼を高度・範囲・深度の 3 方向へ、人間との対話で一問ずつ広げる |
 | [detail-loop](../skills/detail-loop/SKILL.md) | 骨組みのできた製品を細部の単位ごとに仕上げ、直した細部を検査として凍結する。レビューで新しい指摘が出なくなるまで回す |
 | [harness-stocktake](../skills/harness-stocktake/SKILL.md) | Take stock of the whole harness in one report and one approval, then apply on a branch (ハーネスの棚卸し) |
